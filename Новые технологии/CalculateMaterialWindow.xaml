@@ -1,0 +1,47 @@
+﻿<Window x:Class="Новые_технологии.CalculateMaterialWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Расчёт материала"
+        Height="680" Width="600"
+        Background="#FFFFFF"
+        FontFamily="Bahnschrift Light SemiCondensed"
+        WindowStartupLocation="CenterScreen"
+        Icon="/logo.png">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="#BBDCFA" Padding="10" CornerRadius="8">
+            <TextBlock Text="Расчёт необходимого материала" FontSize="26" FontWeight="Bold" Foreground="#0C4882"/>
+        </Border>
+
+        <StackPanel Grid.Row="1" Margin="0,20,0,20">
+            <TextBlock Text="Тип продукции" FontSize="18" Foreground="#0C4882"/>
+            <ComboBox x:Name="ProductTypeBox" Height="35" Margin="0,5,0,15" Background="#FFFFFF" BorderBrush="#0C4882"/>
+            <TextBlock Text="Тип материала" FontSize="18" Foreground="#0C4882"/>
+            <ComboBox x:Name="MaterialTypeBox" Height="35" Margin="0,5,0,15" Background="#FFFFFF" BorderBrush="#0C4882"/>
+            <TextBlock Text="Требуемое количество" FontSize="18" Foreground="#0C4882"/>
+            <TextBox x:Name="RequiredBox" Height="35" Margin="0,5,0,15" Background="#FFFFFF" BorderBrush="#0C4882" PreviewTextInput="OnlyIntInput"/>
+            <TextBlock Text="Количество на складе" FontSize="18" Foreground="#0C4882"/>
+            <TextBox x:Name="StockBox" Height="35" Margin="0,5,0,15" Background="#FFFFFF" BorderBrush="#0C4882" PreviewTextInput="OnlyIntInput"/>
+            <TextBlock Text="Параметр 1" FontSize="18" Foreground="#0C4882"/>
+            <TextBox x:Name="Param1Box" Height="35" Margin="0,5,0,15" Background="#FFFFFF" BorderBrush="#0C4882" PreviewTextInput="OnlyDoubleInput"/>
+            <TextBlock Text="Параметр 2" FontSize="18" Foreground="#0C4882"/>
+            <TextBox x:Name="Param2Box" Height="35" Margin="0,5,0,15" Background="#FFFFFF" BorderBrush="#0C4882" PreviewTextInput="OnlyDoubleInput"/>
+        </StackPanel>
+
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button x:Name="button_Back" Grid.Column="0" Content="Назад" Height="45" Background="#0C4882" Foreground="White" FontSize="20" Margin="0,10,10,0" Click="button_Back_Click"/>
+            <Button x:Name="button_Calculate" Grid.Column="1" Content="Рассчитать" Height="45" Background="#0C4882" Foreground="White" FontSize="20" Margin="10,10,0,0" Click="button_Calculate_Click"/>
+        </Grid>
+    </Grid>
+</Window>

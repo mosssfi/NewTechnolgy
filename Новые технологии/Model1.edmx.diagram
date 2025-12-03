@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a25a12d06b324a25b0112388d72902f1" Name="Diagram1">
+        <EntityTypeShape EntityType="NewTechnologyModel.Delivery" Width="1.5" PointX="3" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="NewTechnologyModel.Material" Width="1.5" PointX="3" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="NewTechnologyModel.Material_type" Width="1.5" PointX="0.75" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="NewTechnologyModel.Partner" Width="1.5" PointX="0.75" PointY="11.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="NewTechnologyModel.Partner_type" Width="1.5" PointX="1.5" PointY="16" IsExpanded="true" />
+        <EntityTypeShape EntityType="NewTechnologyModel.Product" Width="1.5" PointX="3" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="NewTechnologyModel.Product_type" Width="1.5" PointX="0.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="NewTechnologyModel.Sostav_delivery" Width="1.5" PointX="5.25" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="NewTechnologyModel.Sostav_product" Width="1.5" PointX="5.25" PointY="0.75" IsExpanded="true" />
+        <AssociationConnector Association="NewTechnologyModel.FK_Delivery_Partner" ManuallyRouted="false" />
+        <AssociationConnector Association="NewTechnologyModel.FK_Sostav_delivery_Delivery" ManuallyRouted="false" />
+        <AssociationConnector Association="NewTechnologyModel.FK_Material_Material_type" ManuallyRouted="false" />
+        <AssociationConnector Association="NewTechnologyModel.FK_Sostav_product_Material" ManuallyRouted="false" />
+        <AssociationConnector Association="NewTechnologyModel.FK_Partner_Partner_type" ManuallyRouted="false" />
+        <AssociationConnector Association="NewTechnologyModel.FK_Product_Product_type" ManuallyRouted="false" />
+        <AssociationConnector Association="NewTechnologyModel.FK_Sostav_delivery_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="NewTechnologyModel.FK_Sostav_product_Product" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,64 @@
+﻿<Window x:Class="Новые_технологии.AddEditDeliveryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Заявка"
+        Height="825" Width="1268"
+        Background="#FFFFFF"
+        FontFamily="Bahnschrift Light SemiCondensed"
+        Icon="/logo.png"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="0">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="120"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="70"/>
+        </Grid.RowDefinitions>
+
+        <Border Background="#BBDCFA" Grid.Row="0">
+            <DockPanel Margin="20">
+                <Image Source="/logo.png" Height="60" Stretch="Uniform" DockPanel.Dock="Left"/>
+                <TextBlock x:Name="HeaderText" Text="Заявка" FontSize="32" FontWeight="Bold" Foreground="#0C4882" VerticalAlignment="Center" Margin="20,0,0,0"/>
+            </DockPanel>
+        </Border>
+
+        <Grid Grid.Row="1" Margin="30">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="3*"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Grid.Column="0" Margin="0,0,20,0">
+
+                <TextBlock Text="Тип партнёра" FontSize="18" Foreground="#0C4882"/>
+                <ComboBox x:Name="PartnerTypeBox" Height="35" Margin="0,5,0,15" Background="#FFFFFF" BorderBrush="#0C4882"/>
+                <TextBlock Text="Наименование" FontSize="18" Foreground="#0C4882"/>
+                <ComboBox x:Name="PartnerSelectBox" Height="35" Margin="0,5,0,15" Background="#FFFFFF" BorderBrush="#0C4882" SelectionChanged="PartnerSelectBox_SelectionChanged"/>
+                <TextBlock Text="ФИО директора" FontSize="18" Foreground="#0C4882"/>
+                <TextBox x:Name="DirectorBox" Height="35" Margin="0,5,0,15" IsReadOnly="True"/>
+                <TextBlock Text="Адрес" FontSize="18" Foreground="#0C4882"/>
+                <TextBox x:Name="AddressBox" Height="35" Margin="0,5,0,15" IsReadOnly="True"/>
+                <TextBlock Text="Телефон" FontSize="18" Foreground="#0C4882"/>
+                <TextBox x:Name="PhoneBox" Height="35" Margin="0,5,0,15" IsReadOnly="True"/>
+                <TextBlock Text="Email" FontSize="18" Foreground="#0C4882"/>
+                <TextBox x:Name="EmailBox" Height="35" Margin="0,5,0,15" IsReadOnly="True"/>
+                <TextBlock Text="Рейтинг" FontSize="18" Foreground="#0C4882"/>
+                <TextBox x:Name="RatingBox" Height="35" Margin="0,5,0,15" IsReadOnly="True"/>
+            </StackPanel>
+
+            <DataGrid x:Name="ProductsGrid" Grid.Column="1" AutoGenerateColumns="False" CanUserAddRows="False" RowHeight="35" FontSize="16">
+                <DataGrid.Columns>
+                    <DataGridCheckBoxColumn Header="Выбрать" Binding="{Binding IsSelected}" Width="80"/>
+                    <DataGridTextColumn Header="Товар" Binding="{Binding Name}" Width="*"/>
+                    <DataGridTextColumn Header="Количество" Binding="{Binding Quantity}" Width="120"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </Grid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Stretch" Margin="30,10,30,10">
+            <Button x:Name="button_Back" Content="Назад" Width="150" Height="50" Background="#BBDCFA" Foreground="#0C4882" FontSize="20" FontWeight="Bold" Click="button_Back_Click" Margin="0,0,10,0"/>
+            <Button x:Name="button_Save" Content="Сохранить" Width="150" Height="50" Background="#0C4882" Foreground="White"  FontSize="20" FontWeight="Bold" Click="button_Save_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
